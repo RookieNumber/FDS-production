@@ -74,7 +74,7 @@
     "shortDesc": "Default value for altitude",
     "longDesc":  "This value specifies the default altitude for new items added to a mission.",
     "type":             "double",
-    "default":     50.0,
+    "default":     5,
     "min":              0.0,
     "units":            "m",
     "decimalPlaces":    1
@@ -226,7 +226,7 @@
     "name":                 "qLocaleLanguage",
     "shortDesc":            "Language",
     "type":                 "uint32",
-    "default":              0,
+    "default":              112,
     "qgcRebootRequired":    true,
     "comment":              "QLocale::Language id. Fact enum metadata is setup in AppSettings code. QGC reboot required in order to load new json translations into FactMetaData."
 },
