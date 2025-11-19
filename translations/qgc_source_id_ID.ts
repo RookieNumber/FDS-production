@@ -131,6 +131,245 @@
     </message>
 </context>
 <context>
+    <name>APMSpeedComponent</name>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpeedComponent.qml" line="51"/>
+        <source>Mission Speed</source>
+        <translation>Kecepatan Misi</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpeedComponent.qml" line="73"/>
+        <source>Waypoint cruise speed:</source>
+        <translation>Kecepatan jelajah waypoint:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpeedComponent.qml" line="84"/>
+        <source>Sets the default cruise speed used for waypoint navigation.</source>
+        <translation>Mengatur kecepatan jelajah default yang digunakan untuk navigasi waypoint.</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpeedComponent.qml" line="98"/>
+        <source>Loiter Speed</source>
+        <translation>Kecepatan Loiter</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpeedComponent.qml" line="120"/>
+        <source>Manual loiter speed:</source>
+        <translation>Kecepatan loiter manual:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpeedComponent.qml" line="131"/>
+        <source>Sets the default speed when the vehicle loiters or is manually flown without mission commands.</source>
+        <translation>Mengatur kecepatan default ketika kendaraan loiter atau diterbangkan secara manual tanpa perintah misi.</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpeedComponent.qml" line="146"/>
+        <source>Speed configuration is not available.</source>
+        <translation>Konfigurasi kecepatan tidak tersedia.</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpeedComponent.qml" line="151"/>
+        <source>The connected vehicle firmware does not expose speed parameters required by this panel.</source>
+        <translation>Firmware kendaraan yang terhubung tidak mengekspos parameter kecepatan yang diperlukan oleh panel ini.</translation>
+    </message>
+</context>
+<context>
+    <name>APMSprayingComponent</name>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="75"/>
+        <source>Spraying system is not available on this vehicle. The vehicle firmware may not support spraying or the SPRAY_ENABLE parameter is missing.</source>
+        <translation>Sistem penyemprotan tidak tersedia pada kendaraan ini. Firmware kendaraan mungkin tidak mendukung penyemprotan atau parameter SPRAY_ENABLE hilang.</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="86"/>
+        <source>Spraying System</source>
+        <translation>Sistem Penyemprotan</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="105"/>
+        <source>Spraying System:</source>
+        <translation>Sistem Penyemprotan:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="115"/>
+        <source>Enable or disable the spraying system</source>
+        <translation>Aktifkan atau nonaktifkan sistem penyemprotan</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="130"/>
+        <source>Tank Configuration</source>
+        <translation>Konfigurasi Tangki</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="151"/>
+        <source>Tank Capacity:</source>
+        <translation>Kapasitas Tangki:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="177"/>
+        <source>Configure tank capacity and warning levels for liquid monitoring</source>
+        <translation>Konfigurasi kapasitas tangki dan tingkat peringatan untuk pemantauan cairan</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="194"/>
+        <source>Flow Control</source>
+        <translation>Kontrol Aliran</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="216"/>
+        <source>Flow Rate:</source>
+        <translation>Laju Aliran:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="226"/>
+        <source>Minimum Flow Rate:</source>
+        <translation>Laju Aliran Minimum:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="246"/>
+        <source>Configure flow rate settings and monitoring</source>
+        <translation>Konfigurasi pengaturan laju aliran dan pemantauan</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="262"/>
+        <source>Advanced Settings</source>
+        <translation>Pengaturan Lanjutan</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="279"/>
+        <source>Hide Advanced</source>
+        <translation>Sembunyikan Lanjutan</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="279"/>
+        <source>Show Advanced</source>
+        <translation>Tampilkan Lanjutan</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="289"/>
+        <source>Flow Sensor Pin:</source>
+        <translation>Pin Sensor Aliran:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="298"/>
+        <source>Pump Control Pin:</source>
+        <translation>Pin Kontrol Pompa:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="307"/>
+        <source>Flow Multiplier:</source>
+        <translation>Pengali Aliran:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="314"/>
+        <source>Flow Offset:</source>
+        <translation>Offset Aliran:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSprayingComponent.qml" line="323"/>
+        <source>Advanced hardware configuration for flow sensors and pump control</source>
+        <translation>Konfigurasi hardware lanjutan untuk sensor aliran dan kontrol pompa</translation>
+    </message>
+</context>
+<context>
+    <name>APMSpreaderComponent</name>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="73"/>
+        <source>Spreader system is not available on this vehicle. The vehicle firmware may not support spreading or the SPRAY_ENABLE parameter is missing.</source>
+        <translation>Sistem penyebar tidak tersedia pada kendaraan ini. Firmware kendaraan mungkin tidak mendukung penyebaran atau parameter SPRAY_ENABLE hilang.</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="84"/>
+        <source>Spreader System</source>
+        <translation>Sistem Penyebar</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="103"/>
+        <source>Spreader System:</source>
+        <translation>Sistem Penyebar:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="113"/>
+        <source>Enable or disable the spreader system</source>
+        <translation>Aktifkan atau nonaktifkan sistem penyebar</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="129"/>
+        <source>Hopper Configuration</source>
+        <translation>Konfigurasi Hopper</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="150"/>
+        <source>Hopper Capacity:</source>
+        <translation>Kapasitas Hopper:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="175"/>
+        <source>Configure hopper capacity and warning levels for material monitoring</source>
+        <translation>Konfigurasi kapasitas hopper dan tingkat peringatan untuk pemantauan material</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="190"/>
+        <source>Spread Control</source>
+        <translation>Kontrol Penyebaran</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="212"/>
+        <source>Spread Rate:</source>
+        <translation>Laju Penyebaran:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="222"/>
+        <source>Minimum Spread Rate:</source>
+        <translation>Laju Penyebaran Minimum:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="242"/>
+        <source>Configure spread rate settings and monitoring</source>
+        <translation>Konfigurasi pengaturan laju penyebaran dan pemantauan</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="258"/>
+        <source>Advanced Settings</source>
+        <translation>Pengaturan Lanjutan</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="275"/>
+        <source>Hide Advanced</source>
+        <translation>Sembunyikan Lanjutan</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="275"/>
+        <source>Show Advanced</source>
+        <translation>Tampilkan Lanjutan</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="285"/>
+        <source>Spread Sensor Pin:</source>
+        <translation>Pin Sensor Penyebaran:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="294"/>
+        <source>Motor Control Pin:</source>
+        <translation>Pin Kontrol Motor:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="303"/>
+        <source>Spread Multiplier:</source>
+        <translation>Pengali Penyebaran:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="310"/>
+        <source>Spread Offset:</source>
+        <translation>Offset Penyebaran:</translation>
+    </message>
+    <message>
+        <location filename="../src/AutoPilotPlugins/APM/APMSpreaderComponent.qml" line="319"/>
+        <source>Advanced hardware configuration for spread sensors and motor control</source>
+        <translation>Konfigurasi hardware lanjutan untuk sensor penyebaran dan kontrol motor</translation>
+    </message>
+</context>
+<context>
     <name>APMCameraComponent</name>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMCameraComponent.qml" line="175"/>
@@ -1813,209 +2052,209 @@
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="65"/>
         <source>Requires vehicle reboot</source>
-        <translation type="unfinished"></translation>
+        <translation>Memerlukan reboot kendaraan</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="78"/>
         <source>Low action:</source>
-        <translation type="unfinished"></translation>
+        <translation>Aksi rendah:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="85"/>
         <source>Critical action:</source>
-        <translation type="unfinished"></translation>
+        <translation>Aksi kritis:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="92"/>
         <source>Low voltage threshold:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ambang tegangan rendah:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="100"/>
         <source>Critical voltage threshold:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ambang tegangan kritis:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="107"/>
         <source>Low mAh threshold:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ambang mAh rendah:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="114"/>
         <source>Critical mAh threshold:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ambang mAh kritis:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="135"/>
         <source>Reboot vehicle</source>
-        <translation type="unfinished"></translation>
+        <translation>Reboot kendaraan</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="146"/>
         <source>Battery1 Failsafe Triggers</source>
-        <translation type="unfinished"></translation>
+        <translation>Pemicu Failsafe Baterai1</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="180"/>
         <source>Battery2 Failsafe Triggers</source>
-        <translation type="unfinished"></translation>
+        <translation>Pemicu Failsafe Baterai2</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="219"/>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="278"/>
         <source>Failsafe Triggers</source>
-        <translation type="unfinished"></translation>
+        <translation>Pemicu Failsafe</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="237"/>
         <source>Throttle PWM threshold:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ambang PWM throttle:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="251"/>
         <source>GCS failsafe</source>
-        <translation type="unfinished"></translation>
+        <translation>Failsafe GCS</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="295"/>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="365"/>
         <source>Ground Station failsafe:</source>
-        <translation type="unfinished"></translation>
+        <translation>Failsafe Ground Station:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="302"/>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="372"/>
         <source>Throttle failsafe:</source>
-        <translation type="unfinished"></translation>
+        <translation>Failsafe throttle:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="309"/>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="382"/>
         <source>PWM threshold:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ambang PWM:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="315"/>
         <source>Failsafe Crash Check:</source>
-        <translation type="unfinished"></translation>
+        <translation>Pemeriksaan Failsafe Crash:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="344"/>
         <source>General Failsafe Triggers</source>
-        <translation type="unfinished"></translation>
+        <translation>Pemicu Failsafe Umum</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="374"/>
         <source>Disabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Dinonaktifkan</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="374"/>
         <source>Always RTL</source>
-        <translation type="unfinished"></translation>
+        <translation>Selalu RTL</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="375"/>
         <source>Continue with Mission in Auto Mode</source>
-        <translation type="unfinished"></translation>
+        <translation>Lanjutkan dengan Misi dalam Mode Auto</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="375"/>
         <source>Always Land</source>
-        <translation type="unfinished"></translation>
+        <translation>Selalu Mendarat</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="416"/>
         <source>GeoFence</source>
-        <translation type="unfinished"></translation>
+        <translation>GeoFence</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="433"/>
         <source>Enabled</source>
-        <translation type="unfinished"></translation>
+        <translation>Diaktifkan</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="442"/>
         <source>Maximum Altitude</source>
-        <translation type="unfinished"></translation>
+        <translation>Ketinggian Maksimum</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="459"/>
         <source>Circle centered on Home</source>
-        <translation type="unfinished"></translation>
+        <translation>Lingkaran berpusat di Home</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="477"/>
         <source>Inclusion/Exclusion Circles+Polygons</source>
-        <translation type="unfinished"></translation>
+        <translation>Lingkaran+Poligon Inklusi/Eksklusi</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="505"/>
         <source>Breach action</source>
-        <translation type="unfinished"></translation>
+        <translation>Aksi pelanggaran</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="514"/>
         <source>Fence margin</source>
-        <translation type="unfinished"></translation>
+        <translation>Margin pagar</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="543"/>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="672"/>
         <source>Return to Launch</source>
-        <translation type="unfinished"></translation>
+        <translation>Kembali ke Launch</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="573"/>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="686"/>
         <source>Return at current altitude</source>
-        <translation type="unfinished"></translation>
+        <translation>Kembali pada ketinggian saat ini</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="584"/>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="697"/>
         <source>Return at specified altitude:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kembali pada ketinggian yang ditentukan:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="605"/>
         <source>Loiter above Home for:</source>
-        <translation type="unfinished"></translation>
+        <translation>Loiter di atas Home selama:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="623"/>
         <source>Final land stage altitude:</source>
-        <translation type="unfinished"></translation>
+        <translation>Ketinggian tahap pendaratan akhir:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="638"/>
         <source>Final land stage descent speed:</source>
-        <translation type="unfinished"></translation>
+        <translation>Kecepatan turun tahap pendaratan akhir:</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="724"/>
         <source>Arming Checks</source>
-        <translation type="unfinished"></translation>
+        <translation>Pemeriksaan Arming</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.qml" line="755"/>
         <source>Warning: Turning off arming checks can lead to loss of Vehicle control.</source>
-        <translation type="unfinished"></translation>
+        <translation>Peringatan: Mematikan pemeriksaan arming dapat menyebabkan hilangnya kendali Kendaraan.</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.h" line="34"/>
         <source>Safety</source>
-        <translation type="unfinished"></translation>
+        <translation>Keamanan</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.cc" line="24"/>
         <source>Safety Setup is used to setup failsafe actions, leak detection, and arming checks.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pengaturan Keamanan digunakan untuk mengatur aksi failsafe, deteksi kebocoran, dan pemeriksaan arming.</translation>
     </message>
     <message>
         <location filename="../src/AutoPilotPlugins/APM/APMSafetyComponent.cc" line="34"/>
         <source>Safety Setup is used to setup triggers for Return to Land as well as the settings for Return to Land itself.</source>
-        <translation type="unfinished"></translation>
+        <translation>Pengaturan Keamanan digunakan untuk mengatur pemicu Return to Land serta pengaturan untuk Return to Land itu sendiri.</translation>
     </message>
 </context>
 <context>
@@ -5380,6 +5619,87 @@ Click Ok to start the auto-tuning process.
     </message>
 </context>
 <context>
+    <name>EnterPasswordDialog</name>
+    <message>
+        <location filename="../src/QmlControls/EnterPasswordDialog.qml" line="21"/>
+        <source>Enter Password</source>
+        <translation>Masukkan Kata Sandi</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/EnterPasswordDialog.qml" line="33"/>
+        <source>No password set. Please set a password in General Settings first.</source>
+        <translation>Tidak ada kata sandi yang diatur. Silakan atur kata sandi di Pengaturan Umum terlebih dahulu.</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/EnterPasswordDialog.qml" line="41"/>
+        <source>Password cannot be empty.</source>
+        <translation>Kata sandi tidak boleh kosong.</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/EnterPasswordDialog.qml" line="46"/>
+        <source>Incorrect password.</source>
+        <translation>Kata sandi salah.</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/EnterPasswordDialog.qml" line="60"/>
+        <source>Please enter your password to continue.</source>
+        <translation>Silakan masukkan kata sandi Anda untuk melanjutkan.</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/EnterPasswordDialog.qml" line="68"/>
+        <source>Password</source>
+        <translation>Kata Sandi</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/EnterPasswordDialog.qml" line="96"/>
+        <source>Unlock</source>
+        <translation>Buka Kunci</translation>
+    </message>
+</context>
+<context>
+    <name>SetPasswordDialog</name>
+    <message>
+        <location filename="../src/QmlControls/SetPasswordDialog.qml" line="21"/>
+        <source>Set Password</source>
+        <translation>Atur Kata Sandi</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/SetPasswordDialog.qml" line="32"/>
+        <source>Password cannot be empty.</source>
+        <translation>Kata sandi tidak boleh kosong.</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/SetPasswordDialog.qml" line="37"/>
+        <source>Passwords do not match.</source>
+        <translation>Kata sandi tidak cocok.</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/SetPasswordDialog.qml" line="42"/>
+        <source>Failed to set password.</source>
+        <translation>Gagal mengatur kata sandi.</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/SetPasswordDialog.qml" line="56"/>
+        <source>Enter a new password and confirm.</source>
+        <translation>Masukkan kata sandi baru dan konfirmasi.</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/SetPasswordDialog.qml" line="65"/>
+        <source>New Password</source>
+        <translation>Kata Sandi Baru</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/SetPasswordDialog.qml" line="73"/>
+        <source>Confirm Password</source>
+        <translation>Konfirmasi Kata Sandi</translation>
+    </message>
+    <message>
+        <location filename="../src/QmlControls/SetPasswordDialog.qml" line="94"/>
+        <source>Set Password</source>
+        <translation>Atur Kata Sandi</translation>
+    </message>
+</context>
+<context>
     <name>EditPositionDialog</name>
     <message>
         <location filename="../src/QmlControls/EditPositionDialog.qml" line="24"/>
@@ -7202,6 +7522,21 @@ Click Ok to start the auto-tuning process.
         <location filename="../src/UI/AppSettings/GeneralSettings.qml" line="257"/>
         <source>Reset</source>
         <translation>Reset</translation>
+    </message>
+    <message>
+        <location filename="../src/UI/AppSettings/GeneralSettings.qml" line="269"/>
+        <source>Security</source>
+        <translation>Keamanan</translation>
+    </message>
+    <message>
+        <location filename="../src/UI/AppSettings/GeneralSettings.qml" line="272"/>
+        <source>Password Protection</source>
+        <translation>Proteksi Kata Sandi</translation>
+    </message>
+    <message>
+        <location filename="../src/UI/AppSettings/GeneralSettings.qml" line="273"/>
+        <source>Set Password</source>
+        <translation>Set Kata Sandi</translation>
     </message>
 </context>
 <context>
@@ -17544,108 +17879,108 @@ ROTATION_NONE menunjukkan komponen mengarah ke arah penerbangan.</translation>
         <location filename="../src/Settings/UnitsSettings.cc" line="25"/>
         <location filename="../src/Settings/UnitsSettings.cc" line="56"/>
         <source>Feet</source>
-        <translation type="unfinished"></translation>
+        <translation>Kaki</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="25"/>
         <location filename="../src/Settings/UnitsSettings.cc" line="56"/>
         <source>Meters</source>
-        <translation type="unfinished"></translation>
+        <translation>Meter</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="30"/>
         <source>Horizontal Distance</source>
-        <translation type="unfinished"></translation>
+        <translation>Jarak Horizontal</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="61"/>
         <source>Vertical Distance</source>
-        <translation type="unfinished"></translation>
+        <translation>Jarak Vertikal</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="86"/>
         <source>SquareFeet</source>
-        <translation type="unfinished"></translation>
+        <translation>Kaki Persegi</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="86"/>
         <source>SquareMeters</source>
-        <translation type="unfinished"></translation>
+        <translation>Meter Persegi</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="86"/>
         <source>SquareKilometers</source>
-        <translation type="unfinished"></translation>
+        <translation>Kilometer Persegi</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="86"/>
         <source>Hectares</source>
-        <translation type="unfinished"></translation>
+        <translation>Hektar</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="86"/>
         <source>Acres</source>
-        <translation type="unfinished"></translation>
+        <translation>Acre</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="86"/>
         <source>SquareMiles</source>
-        <translation type="unfinished"></translation>
+        <translation>Mil Persegi</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="96"/>
         <source>Area</source>
-        <translation type="unfinished"></translation>
+        <translation>Luas</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="122"/>
         <source>Knots</source>
-        <translation type="unfinished"></translation>
+        <translation>Knot</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="131"/>
         <source>Speed</source>
-        <translation type="unfinished"></translation>
+        <translation>Kecepatan</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="157"/>
         <source>Celsius</source>
-        <translation type="unfinished"></translation>
+        <translation>Celsius</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="157"/>
         <source>Fahrenheit</source>
-        <translation type="unfinished"></translation>
+        <translation>Fahrenheit</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="161"/>
         <source>Temperature</source>
-        <translation type="unfinished"></translation>
+        <translation>Suhu</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="187"/>
         <source>Grams</source>
-        <translation type="unfinished"></translation>
+        <translation>Gram</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="187"/>
         <source>Kilograms</source>
-        <translation type="unfinished"></translation>
+        <translation>Kilogram</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="187"/>
         <source>Ounces</source>
-        <translation type="unfinished"></translation>
+        <translation>Ons</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="187"/>
         <source>Pounds</source>
-        <translation type="unfinished"></translation>
+        <translation>Pon</translation>
     </message>
     <message>
         <location filename="../src/Settings/UnitsSettings.cc" line="195"/>
         <source>Weight</source>
-        <translation type="unfinished"></translation>
+        <translation>Berat</translation>
     </message>
 </context>
 <context>
